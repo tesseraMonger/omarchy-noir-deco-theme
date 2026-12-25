@@ -30,4 +30,5 @@ omarchy theme install https://github.com/tesseraMonger/omarchy-noir-deco-theme
 ## Notes
 
 - Wallpapers were curated from publicly available Art Deco artwork and generative stills; if you are the author of an image and would like it credited or removed, please open an issue.
+- Theme files are [MIT-licensed](LICENSE); wallpaper sources are listed in [CREDITS.md](CREDITS.md).
 - Palette checked with `omarchy theme check`.
